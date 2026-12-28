@@ -1,28 +1,17 @@
-# Fibonacci-Sequence-Converter
+# Fibonacci Sequence
 
-The Fibonacci sequence is a series of numbers in which each number is the sum of the two that precede it.
+A small Python program that prints the start of the [Fibonacci sequence](https://en.wikipedia.org/wiki/Fibonacci_number), where each number is the sum of the two before it.
 
-# Try it!
-You can try this and more codes by entering this link: https://bit.ly/3u5JbIH
+## Run
 
-To test the codes first you need to enter the directory, type on the terminal:
-- cd ReneBourdeth/
+```
+python3 fibonacci.py
+```
 
-To execute Python programs type on the terminal: 
-- python3 (filename).py
+Type a number greater than 1. For example, `7` prints:
 
-To execute C programs type on the terminal: 
-- /make (filename)
-- ./(filename)
+```
+1 1 2 3 5 8 13 21
+```
 
-# How it works / What it does
-
-This program converts decimal numbers to the fibonacci sequence numbers. 
-
-The Fibonacci sequence can be described using a mathematical equation: Xn+2= Xn+1 + Xn
-
-Starting at 0 and 1, the sequence looks like this: 0, 1, 1, 2, 3, 5, 8, 13, 21, 34, and so on forever. 
-
-# More info
-- https://en.wikipedia.org/wiki/Fibonacci_number
-
+The program keeps asking for numbers. Press Ctrl+C to stop it.
